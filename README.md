@@ -1,5 +1,9 @@
 # ISM2411 Capstone Project - Accounts Payable Analysis
 
+## Video Presentation
+
+YouTube Link:
+
 ## Student Information
 
 **Name:** Liz Zayas
@@ -107,9 +111,3 @@ python capstone_liz_zayas.py
 5. The cleaned dataset will be saved as clean_data.csv.
 
 ---
-
-## Video Presentation
-
-YouTube Link:
-
-(Add video link here after recording.)
