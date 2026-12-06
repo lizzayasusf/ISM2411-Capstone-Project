@@ -272,9 +272,11 @@ plt.tight_layout()
 
 plt.savefig("charts/chart1_top_vendors.png")
 
-plt.show()
+plt.close()
 
 # --- 6. BUSINESS QUESTION 2 --------------------
+
+print("Starting Question 2")
 
 # Question:
 # Which departments spend the most money?
@@ -287,6 +289,9 @@ department_totals = (
 
 print("\nDepartment Spending:")
 print(department_totals)
+
+print("Question 2 analysis complete")
+print("Starting Question 2 chart")
 
 plt.figure(figsize=(10, 6))
 
@@ -304,16 +309,47 @@ plt.tight_layout()
 
 plt.savefig("charts/chart2_department_spending.png")
 
-plt.show()
+plt.close()
+print("Question 2 chart complete")
 
 # --- 7. BUSINESS QUESTION 3 --------------------
 
 # Question:
 # Which vendors are paid late most often?
 
-# Analysis and chart will go here.
+late_vendor_pct = (
+    df.groupby("vendor")["late_payment"]
+    .mean()
+    .sort_values(ascending=False)
+)
 
+top_late_vendors = late_vendor_pct.head(10)
+
+print("\nVendors With Highest Late Payment Rate:")
+print(top_late_vendors)
+
+plt.figure(figsize=(10, 6))
+
+top_late_vendors.plot(kind="bar")
+
+plt.title("Vendors With Highest Late Payment Rate")
+plt.xlabel("Vendor")
+plt.ylabel("Late Payment Rate")
+
+plt.xticks(rotation=45)
+
+plt.grid(axis="y", linestyle="--", alpha=0.7)
+
+plt.tight_layout()
+
+plt.savefig("charts/chart3_late_payment_rate.png")
+
+plt.close()
+
+print("Question 3 complete")
 
 # --- 8. SAVE CLEAN DATA ------------------------
 
-# Save cleaned data here later.
+df.to_csv("data/clean_data.csv", index=False)
+
+print("\nClean dataset saved successfully.")
