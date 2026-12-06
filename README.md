@@ -54,11 +54,15 @@ The following cleaning steps were performed:
 
 ## Business Questions
 
+
 1. Which vendors receive the largest total payments?
+Ledgerly Cloud received the largest total payments, exceeding $3.28 million. Northgate Consulting and Cobalt Software Co were the next highest-paid vendors.
 
 2. Which departments spend the most money?
+The Information Technology department had the highest spending at approximately $4.82 million, followed by Marketing and Finance.
 
 3. Which vendors are paid late most often?
+Suncoast Travel Group had the highest late-payment rate at approximately 66.3%. Several other vendors also showed relatively high rates of late payment, indicating opportunities to improve payment processes.
 
 ---
 
